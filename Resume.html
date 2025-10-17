@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maverick - Beginner Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* BMW Inspired Theme */
+    :root {
+      --bmw-blue: #0066b1;
+      --bmw-black: #111;
+      --bmw-white: #f5f5f5;
+      --bmw-gray: #222;
+      --accent: #007aff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bmw-black);
+      color: var(--bmw-white);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--bmw-blue), var(--bmw-black));
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      color: #dfe6ee;
+      margin-top: 8px;
+    }
+
+    .contact-info a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      color: var(--bmw-blue);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 1100px;
+      margin: 40px auto;
+      gap: 25px;
+      padding: 0 20px;
+    }
+
+    .main-content, .sidebar {
+      background-color: var(--bmw-gray);
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .main-content {
+      flex: 2 1 600px;
+    }
+
+    .sidebar {
+      flex: 1 1 300px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section h2 {
+      color: var(--bmw-blue);
+      border-bottom: 2px solid var(--bmw-blue);
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      text-transform: uppercase;
+    }
+
+    .project-entry {
+      margin-bottom: 20px;
+    }
+
+    .project-entry h3 {
+      margin-bottom: 5px;
+      color: var(--bmw-white);
+    }
+
+    .project-entry a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .project-entry a:hover {
+      text-decoration: underline;
+    }
+
+    .project-details {
+      font-size: 0.9em;
+      color: #ccc;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 5px;
+    }
+
+    .skills-list strong {
+      color: var(--bmw-blue);
+      display: block;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9em;
+      background-color: var(--bmw-gray);
+      margin-top: 40px;
+      color: #bbb;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maverick</h1>
+    <p>Second-Year Computer Engineering Student | HTML, C, Java Developer</p>
+    <div class="contact-info">
+      <a href="mailto:vimalmaurya@email.com">vimalmaurya@email.com</a> |
+      <a href="https://github.com/mauryavimal598-sys" target="_blank">GitHub Profile</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="main-content">
+      <section class="section">
+        <h2>Objective</h2>
+        <p>
+          Enthusiastic second-year Computer Engineering student from 
+          <strong>Shah and Anchor Kutchhi Engineering College</strong>, Chembur, Mumbai.
+          Passionate about web technologies, algorithms, and software development. 
+          Looking for internship opportunities to apply classroom knowledge into practical, real-world projects.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>GitHub Projects</h2>
+
+        <div class="project-entry">
+          <h3><a href="https://github.com/mauryavimal598-sys/SJF_Simulation_3DPrinter" target="_blank">SJF Simulation 3D Printer</a></h3>
+          <p class="project-details">HTML | C | Algorithms & Scheduling</p>
+          <ul>
+            <li>Simulated the Shortest Job First (SJF) scheduling algorithm applied in 3D printing queue optimization.</li>
+            <li>Developed the interface using HTML for user-friendly visualization.</li>
+            <li>Understood CPU scheduling and process management fundamentals.</li>
+          </ul>
+        </div>
+
+        <div class="project-entry">
+          <h3><a href="https://github.com/mauryavimal598-sys/WT_MicroProj" target="_blank">Web Technology Mini Project</a></h3>
+          <p class="project-details">HTML | CSS | JavaScript | Web Design</p>
+          <ul>
+            <li>Built an interactive and responsive website using core web technologies.</li>
+            <li>Applied styling and design principles for better user experience.</li>
+            <li>Learned teamwork and GitHub collaboration techniques.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="sidebar">
+      <section class="section">
+        <h2>Education</h2>
+        <p><strong>B.Tech in Computer Engineering</strong><br>
+        Shah and Anchor Kutchhi Engineering College<br>
+        Chembur, Mumbai<br>
+        Expected Graduation: 2028</p>
+      </section>
+
+      <section class="section">
+        <h2>Skills</h2>
+        <div class="skills-list">
+          <p><strong>Languages:</strong> C, Java, JavaScript, HTML, CSS</p>
+          <p><strong>Tools:</strong> Git, GitHub, VS Code, Linux, Windows</p>
+          <p><strong>Concepts:</strong> Data Structures, Operating Systems, OOP</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Maverick | Shah and Anchor Kutchhi Engineering College, Chembur, Mumbai</p>
+  </footer>
+</body>
+</html>
